@@ -7,6 +7,10 @@
 export const SUPABASE_URL = 'https://nmgqypfmlzvrvvzdlelo.supabase.co';
 export const SUPABASE_ANON_KEY = 'sb_publishable_RFzoHg4FAv0JQJCW-MVLtA_tDbOOlsk';
 
+const PROJECT_REF = (SUPABASE_URL.match(/^https:\/\/([^.]+)\.supabase\.co/) || [])[1] || 'default';
+const LOCAL_LEADERBOARD_KEY = `cafe_tycoon_leaderboard_${PROJECT_REF}`;
+const LEGACY_LEADERBOARD_KEY = 'cafe_tycoon_leaderboard';
+
 export class LeaderboardService {
   static isConfigured() {
     return SUPABASE_URL && 
@@ -36,6 +40,7 @@ export class LeaderboardService {
    */
   static async getEntries() {
     let entries = [];
+    let remoteSuccess = false;
     if (this.isConfigured()) {
       try {
         const response = await fetch(`${SUPABASE_URL}/rest/v1/leaderboard?select=*&order=money.desc&limit=50`, {
@@ -50,6 +55,7 @@ export class LeaderboardService {
         if (response.ok) {
           const data = await response.json();
           if (Array.isArray(data)) {
+            remoteSuccess = true;
             entries = data.map(item => ({
               userName: item.user_name,
               cafeName: item.cafe_name,
@@ -71,18 +77,26 @@ export class LeaderboardService {
       }
     }
 
-    // Always merge local entries with remote entries to guarantee freshly saved local scores show up immediately
     const localEntries = this.getLocalEntries();
+
+    // Offline fallback: if Supabase could not be reached, show local backup entries
+    if (!remoteSuccess) {
+      return localEntries.slice(0, 50);
+    }
+
+    // Online: Supabase is source of truth; only merge just-saved local entries (< 2 min old)
+    // so a freshly completed run appears immediately even before remote indexing settles.
+    const now = Date.now();
     const map = new Map();
 
-    // Add Supabase entries first
     entries.forEach(item => {
       const key = `${item.userName}_${item.cafeName}_${item.money}_${item.days}`;
       map.set(key, item);
     });
 
-    // Add local entries (including freshly saved score) if not already present
     localEntries.forEach(item => {
+      const isJustSaved = item.savedAt && (now - item.savedAt < 120000);
+      if (!isJustSaved) return;
       const key = `${item.userName}_${item.cafeName}_${item.money}_${item.days}`;
       if (!map.has(key)) {
         map.set(key, item);
@@ -140,7 +154,11 @@ export class LeaderboardService {
 
   static getLocalEntries() {
     try {
-      const raw = localStorage.getItem('cafe_tycoon_leaderboard');
+      // Remove stale cache left over from the retired Supabase database
+      if (localStorage.getItem(LEGACY_LEADERBOARD_KEY)) {
+        localStorage.removeItem(LEGACY_LEADERBOARD_KEY);
+      }
+      const raw = localStorage.getItem(LOCAL_LEADERBOARD_KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
         if (Array.isArray(parsed)) {
@@ -156,10 +174,10 @@ export class LeaderboardService {
   static saveLocalEntry(entry) {
     try {
       let entries = this.getLocalEntries();
-      entries.push(entry);
+      entries.push({ ...entry, savedAt: Date.now() });
       entries.sort((a, b) => (Number(b.money) || 0) - (Number(a.money) || 0));
       const trimmed = entries.slice(0, 50);
-      localStorage.setItem('cafe_tycoon_leaderboard', JSON.stringify(trimmed));
+      localStorage.setItem(LOCAL_LEADERBOARD_KEY, JSON.stringify(trimmed));
     } catch (e) {
       console.error('Failed to save score locally:', e);
     }
