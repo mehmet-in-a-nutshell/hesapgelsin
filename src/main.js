@@ -15,6 +15,7 @@ import { QuestManager } from './game/QuestManager.js';
 import { WeatherManager } from './game/WeatherManager.js';
 import { UIManager } from './ui/UIManager.js';
 import { audioEngine } from './audio/AudioEngine.js';
+import { LeaderboardService } from './game/LeaderboardService.js';
 
 let canvas, renderer, gameState, recipeManager, customerSystem, employeeSystem, repairmanSystem, questManager, weatherManager, uiManager;
 let lastTime = performance.now();
@@ -58,6 +59,7 @@ async function init() {
     renderer.customerSystem = customerSystem;
 
     audioEngine.gameState = gameState;
+    LeaderboardService.keepAlive();
 
     // Attempt immediate auto-start on load for Welcome Screen
     const unlockAudio = () => {

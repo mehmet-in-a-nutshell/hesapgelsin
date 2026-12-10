@@ -4,8 +4,8 @@
  */
 
 // Supabase Configuration
-export const SUPABASE_URL = 'https://nnkovapfyfleeqcdgsed.supabase.co';
-export const SUPABASE_ANON_KEY = 'sb_publishable_zpuEh_wz2fAGHxvTyX_gmw_g9wsf9h7';
+export const SUPABASE_URL = 'https://nmgqypfmlzvrvvzdlelo.supabase.co';
+export const SUPABASE_ANON_KEY = 'sb_publishable_RFzoHg4FAv0JQJCW-MVLtA_tDbOOlsk';
 
 export class LeaderboardService {
   static isConfigured() {
@@ -14,6 +14,21 @@ export class LeaderboardService {
            !SUPABASE_URL.includes('YOUR_SUPABASE_PROJECT_ID') && 
            SUPABASE_ANON_KEY && 
            !SUPABASE_ANON_KEY.includes('YOUR_SUPABASE_ANON_KEY');
+  }
+
+  /**
+   * Lightweight non-blocking ping on game load so every site visit resets
+   * Supabase Free tier's 7-day inactivity pause timer.
+   */
+  static keepAlive() {
+    if (!this.isConfigured()) return;
+    fetch(`${SUPABASE_URL}/rest/v1/leaderboard?select=id&limit=1`, {
+      method: 'GET',
+      headers: {
+        'apikey': SUPABASE_ANON_KEY,
+        'Authorization': `Bearer ${SUPABASE_ANON_KEY}`
+      }
+    }).catch(() => {});
   }
 
   /**
