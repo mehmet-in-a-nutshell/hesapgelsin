@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>Cafe Tycoon - Kafe Yönetim Simülasyonu</title>
+  <title>Hesap Gelsin – Ücretsiz Kafe İşletme Oyunu</title>
   <meta name="description" content="Commercial-quality 2.5D Isometric Cafe Management Simulation Game">
   <meta name="theme-color" content="#120e0b">
   <meta name="mobile-web-app-capable" content="yes">
@@ -11,6 +11,43 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Hesap Gelsin">
   <link rel="manifest" href="/manifest.webmanifest">
+
+  <!-- Social share preview (Open Graph / X). Live domain: hesapgelsin.com -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hesap Gelsin">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Hesap Gelsin – Ücretsiz Kafe İşletme Oyunu">
+  <meta property="og:description" content="Kendi kafeni kur, barista işe al, menünü fiyatla ve şehrin en popüler kafesi ol! Tarayıcıda, indirmeden ücretsiz oyna. ☕">
+  <meta property="og:url" content="https://hesapgelsin.com/">
+  <meta property="og:image" content="https://hesapgelsin.com/welcome_bg.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="Hesap Gelsin kafe işletme oyunundan sıcak bir kafe görüntüsü">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hesap Gelsin – Ücretsiz Kafe İşletme Oyunu">
+  <meta name="twitter:description" content="Kendi kafeni kur, barista işe al, menünü fiyatla ve şehrin en popüler kafesi ol! Tarayıcıda ücretsiz oyna. ☕">
+  <meta name="twitter:image" content="https://hesapgelsin.com/welcome_bg.png">
+
+  <!-- Structured data: helps Google understand this is a free browser game -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Hesap Gelsin",
+    "alternateName": "Hesap Gelsin Kafe Oyunu",
+    "description": "Tarayıcıda oynanan ücretsiz 2.5D izometrik kafe işletme ve kahve dükkanı simülasyonu. Kafeni dekore et, barista işe al, stok ve menü yönet, kredi çek ve liderlik tablosunda yarış.",
+    "url": "https://hesapgelsin.com/",
+    "image": "https://hesapgelsin.com/welcome_bg.png",
+    "inLanguage": "tr",
+    "genre": ["Simülasyon", "İşletme", "Strateji"],
+    "gamePlatform": ["Web tarayıcısı", "Mobil tarayıcı"],
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any",
+    "playMode": "SinglePlayer",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TRY" }
+  }
+  </script>
   <link rel="stylesheet" href="/src/style.css">
 </head>
 <body>
@@ -218,6 +255,28 @@
           <span class="tip-icon">💡</span>
           <span id="welcome-daily-tip-text">İpucu: Baristalarınıza iyi eğitim verin ve hava durumunu takip edin!</span>
         </div>
+
+        <!-- Visible, crawlable game description (SEO) -->
+        <details class="welcome-about">
+          <summary>Hesap Gelsin nedir?</summary>
+          <section>
+            <h2>Tarayıcıda ücretsiz kafe işletme oyunu</h2>
+            <p>
+              <strong>Hesap Gelsin</strong>, indirmeden doğrudan tarayıcıda oynanan ücretsiz bir
+              <strong>kafe işletme ve kahve dükkanı simülasyonudur</strong>. Kendi kafeni kur,
+              masa ve sandalyelerle dekore et, barista işe al, menü fiyatlarını belirle ve
+              müşterilerini mutlu ederek şehrin en popüler kafesi ol.
+            </p>
+            <ul>
+              <li>☕ Kahve, latte ve tatlı menüsü; stok ve soğuk depo yönetimi</li>
+              <li>👨‍🍳 Farklı yeteneklere sahip baristalar ve personel yönetimi</li>
+              <li>🌧️ Hava durumu ve lokasyona göre değişen müşteri akışı</li>
+              <li>🏦 Banka kredisi, itibar sistemi ve 50 görev</li>
+              <li>🏆 Global liderlik tablosunda diğer kafe işletmecileriyle yarış</li>
+              <li>📱 Bilgisayarda ve telefonda (yatay ekranda) oynanabilir</li>
+            </ul>
+          </section>
+        </details>
       </div>
     </div>
 
