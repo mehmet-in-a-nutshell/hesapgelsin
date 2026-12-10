@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>Hesap Gelsin – Ücretsiz Kafe İşletme Oyunu</title>
+  <title>Hesap Gelsin – Ücretsiz Kafe İşletme ve Simülasyon Oyunu</title>
   <meta name="google-site-verification" content="ALI43v_dPr4484urTEJZdpqFdd4K2Kk_RjEMaGdm7k4" />
-  <meta name="description" content="Commercial-quality 2.5D Isometric Cafe Management Simulation Game">
+  <meta name="description" content="Hesap Gelsin, tarayıcıda indirmeden ücretsiz oynanan Türkçe kafe işletme ve kahve dükkanı simülasyon oyunudur. Kafeni kur, barista işe al, menü fiyatlarını belirle ve liderlik tablosunda yarış!">
+  <link rel="canonical" href="https://hesapgelsin.com/">
   <meta name="theme-color" content="#120e0b">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -35,24 +36,66 @@
   <meta name="twitter:description" content="Kendi kafeni kur, barista işe al, menünü fiyatla ve şehrin en popüler kafesi ol! Tarayıcıda ücretsiz oyna. ☕">
   <meta name="twitter:image" content="https://hesapgelsin.com/welcome_bg.png">
 
-  <!-- Structured data: helps Google understand this is a free browser game -->
+  <!-- Structured data: VideoGame + FAQPage for Google Search & AI Answer Engines -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "VideoGame",
-    "name": "Hesap Gelsin",
-    "alternateName": "Hesap Gelsin Kafe Oyunu",
-    "description": "Tarayıcıda oynanan ücretsiz 2.5D izometrik kafe işletme ve kahve dükkanı simülasyonu. Kafeni dekore et, barista işe al, stok ve menü yönet, kredi çek ve liderlik tablosunda yarış.",
-    "url": "https://hesapgelsin.com/",
-    "image": "https://hesapgelsin.com/welcome_bg.png",
-    "inLanguage": "tr",
-    "genre": ["Simülasyon", "İşletme", "Strateji"],
-    "gamePlatform": ["Web tarayıcısı", "Mobil tarayıcı"],
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Any",
-    "playMode": "SinglePlayer",
-    "isAccessibleForFree": true,
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TRY" }
+    "@graph": [
+      {
+        "@type": "VideoGame",
+        "name": "Hesap Gelsin",
+        "alternateName": ["Hesap Gelsin Kafe Oyunu", "Hesap Gelsin Kafe Simülasyonu"],
+        "description": "Tarayıcıda indirmeden ücretsiz oynanan Türkçe 2.5D izometrik kafe işletme ve kahve dükkanı simülasyon oyunu. Kafeni dekore et, barista işe al, stok ve menü yönet, kredi çek ve global liderlik tablosunda yarış.",
+        "keywords": "kafe oyunu, simülasyon oyunu, kafe işletme oyunu, kahve dükkanı simülasyonu, Türkçe tarayıcı oyunları, tycoon oyunu, ücretsiz web oyunu",
+        "url": "https://hesapgelsin.com/",
+        "image": "https://hesapgelsin.com/welcome_bg.png",
+        "inLanguage": "tr",
+        "genre": ["Simülasyon", "İşletme", "Strateji", "Tycoon"],
+        "gamePlatform": ["Web tarayıcısı", "Mobil tarayıcı"],
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any",
+        "playMode": "SinglePlayer",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TRY" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Hesap Gelsin nasıl bir oyun?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hesap Gelsin, indirme veya kurulum gerektirmeden doğrudan web tarayıcısında oynanan ücretsiz bir Türkçe 2.5D izometrik kafe işletme ve kahve dükkanı simülasyon oyunudur."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hesap Gelsin ücretsiz mi ve indirmeden oynanır mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet, tamamen ücretsizdir. Bilgisayar veya telefon tarayıcısından hesapgelsin.com adresine girerek kurulumsuz ve üyelik zorunluluğu olmadan hemen oynanabilir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hesap Gelsin telefondan (mobilde) oynanabilir mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet, hem masaüstü bilgisayarlarda hem de iOS ve Android mobil tarayıcılarda yatay ekran modunda dokunmatik kontrollerle oynanabilir; ayrıca ana ekrana uygulama (PWA) olarak eklenebilir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Oyunda hangi kafe işletme ve simülasyon mekanikleri var?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kafe dekorasyonu ve ekipman dizilimi, barista işe alımı ve personel yetenekleri, kahve ve tatlı menüsü fiyatlandırması, stok ve soğuk depo yönetimi, dinamik hava durumu ve lokasyon trafiği, banka kredisi sistemi, 50 görev ve online global liderlik tablosu bulunur."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <link rel="stylesheet" href="/src/style.css">
@@ -282,6 +325,13 @@
               <li>🏆 Global liderlik tablosunda diğer kafe işletmecileriyle yarış</li>
               <li>📱 Bilgisayarda ve telefonda (yatay ekranda) oynanabilir</li>
             </ul>
+            <div class="welcome-faq">
+              <h3>Sıkça Sorulan Sorular</h3>
+              <p><strong>Hesap Gelsin nasıl bir oyun?</strong><br>İndirme veya kurulum gerektirmeden doğrudan web tarayıcısında oynanan ücretsiz bir Türkçe 2.5D izometrik kafe işletme ve kahve dükkanı simülasyon oyunudur.</p>
+              <p><strong>Ücretsiz mi ve indirmeden oynanır mı?</strong><br>Evet, tamamen ücretsizdir. Bilgisayar veya telefon tarayıcısından hesapgelsin.com adresine girerek kurulumsuz ve üyelik zorunluluğu olmadan hemen oynanabilir.</p>
+              <p><strong>Telefondan (mobilde) oynanabilir mi?</strong><br>Evet, hem masaüstü bilgisayarlarda hem de iOS ve Android mobil tarayıcılarda yatay ekran modunda dokunmatik kontrollerle oynanabilir; ayrıca ana ekrana uygulama olarak eklenebilir.</p>
+              <p><strong>Hangi kafe işletme ve simülasyon mekanikleri var?</strong><br>Kafe dekorasyonu, barista işe alımı ve personel yetenekleri, kahve ve tatlı menüsü fiyatlandırması, stok ve soğuk depo yönetimi, hava durumu ve lokasyon trafiği, banka kredisi sistemi, 50 görev ve online global liderlik tablosu bulunur.</p>
+            </div>
           </section>
         </details>
       </div>

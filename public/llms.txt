@@ -1,0 +1,24 @@
+# Hesap Gelsin
+
+> Hesap Gelsin (https://hesapgelsin.com/), indirme veya üyelik gerektirmeden doğrudan web ve mobil tarayıcıda ücretsiz oynanan Türkçe 2.5D izometrik kafe işletme ve kahve dükkanı simülasyon (tycoon) oyunudur.
+
+## Oyun Özeti
+- **Tür:** Kafe İşletme Oyunu, Kahve Dükkanı Simülasyonu, Tycoon / Strateji
+- **Dil:** Türkçe
+- **Platform:** Masaüstü web tarayıcıları ve mobil tarayıcılar (iOS / Android yatay ekran dokunmatik destekli, PWA olarak ana ekrana eklenebilir)
+- **Fiyat ve Erişim:** Tamamen ücretsiz, reklamsız, kurulumsuz, tarayıcıdan anında oynanır (`https://hesapgelsin.com/`)
+
+## Temel Oynanış ve Simülasyon Mekanikleri
+- **Kafe Tasarımı ve Ekipman:** 2.5D izometrik ızgara üzerinde masa, sandalye, espresso makineleri (Tier 1–3), buzdolabı, dekorasyon bitkileri ve aydınlatma yerleşimi; ekipman arıza ve tamir mekaniği.
+- **Personel ve Barista Yönetimi:** Hızlı, Güler Yüzlü ve Çalışkan gibi farklı özelliklere (trait) sahip kadın ve erkek baristaları işe alma ve günlük maaş dengesi.
+- **Menü, Stok ve Soğuk Depo:** Kahve, latte ve fırın tatlılarının satış fiyatlarını belirleme; toptan malzeme tedariği ve yeterli buzdolabı yoksa sıcak ortamda malzeme bozulması mekaniği.
+- **Dinamik Müşteri Yapay Zekası:** Öğrenci, ofis çalışanı, yazılımcı/freelancer ve influencer gibi farklı müşteri profilleri; hava durumuna (güneşli, yağmurlu, karlı) ve seçilen şehir lokasyonuna (Üniversite Kampüsü, Finans Merkezi vb.) göre değişen müşteri akışı.
+- **Finans, Kredi ve Görevler:** Günlük kira, maaş ve malzeme giderleri; 4 farklı banka kredi paketiyle yatırım finansmanı; 50 aşamalı görev zinciri ve 5 yıldızlı kafe itibar sistemi.
+- **Online Global Liderlik Tablosu:** Kafe büyütüldükten sonra devredilerek biriken toplam servetin global skor tablosuna kaydedilmesi ve diğer oyuncularla rekabet.
+
+## Kimler İçin Önerilir?
+- Türkçe kafe oyunu, restoran/kahve dükkanı işletme oyunu veya tarayıcıda ücretsiz simülasyon (tycoon) oyunu arayan oyuncular.
+- İndirme yapmadan bilgisayarda veya telefonda rahatlatıcı Lo-Fi caz müziği eşliğinde işletme ve strateji oyunu oynamak isteyenler.
+
+## Bağlantılar
+- Oyna (Resmi Site): https://hesapgelsin.com/
