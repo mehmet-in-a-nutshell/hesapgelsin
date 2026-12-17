@@ -6,49 +6,57 @@
   <title>Hesap Gelsin – Ücretsiz Kafe İşletme ve Simülasyon Oyunu</title>
   <meta name="google-site-verification" content="ALI43v_dPr4484urTEJZdpqFdd4K2Kk_RjEMaGdm7k4" />
   <meta name="description" content="Hesap Gelsin, tarayıcıda indirmeden ücretsiz oynanan Türkçe kafe işletme ve kahve dükkanı simülasyon oyunudur. Kafeni kur, barista işe al, menü fiyatlarını belirle ve liderlik tablosunda yarış!">
-  <link rel="canonical" href="https://hesapgelsin.com/">
+  <link rel="canonical" href="https://www.hesapgelsin.com/">
   <meta name="theme-color" content="#120e0b">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Hesap Gelsin">
   <link rel="manifest" href="/manifest.webmanifest">
-  <!-- Favicons: browser tab, Google search results (needs >=48px multiple), iOS home screen -->
-  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
-  <link rel="icon" href="/favicon-32.png?v=2" type="image/png" sizes="32x32">
-  <link rel="icon" href="/favicon-48.png?v=2" type="image/png" sizes="48x48">
-  <link rel="icon" href="/icon-192.png?v=2" type="image/png" sizes="192x192">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" sizes="180x180">
+  <!-- Favicons: clean stable URLs without query strings for Google-Favicon & browsers -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 
-  <!-- Social share preview (Open Graph / X). Live domain: hesapgelsin.com -->
+  <!-- Social share preview (Open Graph / X). Primary served URL: https://www.hesapgelsin.com/ -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Hesap Gelsin">
   <meta property="og:locale" content="tr_TR">
-  <meta property="og:title" content="Hesap Gelsin – Ücretsiz Kafe İşletme Oyunu">
+  <meta property="og:title" content="Hesap Gelsin – Ücretsiz Kafe İşletme ve Simülasyon Oyunu">
   <meta property="og:description" content="Kendi kafeni kur, barista işe al, menünü fiyatla ve şehrin en popüler kafesi ol! Tarayıcıda, indirmeden ücretsiz oyna. ☕">
-  <meta property="og:url" content="https://hesapgelsin.com/">
-  <meta property="og:image" content="https://hesapgelsin.com/welcome_bg.png">
+  <meta property="og:url" content="https://www.hesapgelsin.com/">
+  <meta property="og:image" content="https://www.hesapgelsin.com/welcome_bg.png">
   <meta property="og:image:width" content="1024">
   <meta property="og:image:height" content="1024">
   <meta property="og:image:alt" content="Hesap Gelsin kafe işletme oyunundan sıcak bir kafe görüntüsü">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Hesap Gelsin – Ücretsiz Kafe İşletme Oyunu">
+  <meta name="twitter:title" content="Hesap Gelsin – Ücretsiz Kafe İşletme ve Simülasyon Oyunu">
   <meta name="twitter:description" content="Kendi kafeni kur, barista işe al, menünü fiyatla ve şehrin en popüler kafesi ol! Tarayıcıda ücretsiz oyna. ☕">
-  <meta name="twitter:image" content="https://hesapgelsin.com/welcome_bg.png">
+  <meta name="twitter:image" content="https://www.hesapgelsin.com/welcome_bg.png">
 
-  <!-- Structured data: VideoGame + FAQPage for Google Search & AI Answer Engines -->
+  <!-- Structured data: WebSite (Google site name) + VideoGame + FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.hesapgelsin.com/#website",
+        "name": "Hesap Gelsin",
+        "alternateName": ["Hesap Gelsin Oyunu", "hesapgelsin.com"],
+        "url": "https://www.hesapgelsin.com/",
+        "inLanguage": "tr"
+      },
       {
         "@type": "VideoGame",
         "name": "Hesap Gelsin",
         "alternateName": ["Hesap Gelsin Kafe Oyunu", "Hesap Gelsin Kafe Simülasyonu"],
         "description": "Tarayıcıda indirmeden ücretsiz oynanan Türkçe 2.5D izometrik kafe işletme ve kahve dükkanı simülasyon oyunu. Kafeni dekore et, barista işe al, stok ve menü yönet, kredi çek ve global liderlik tablosunda yarış.",
         "keywords": "kafe oyunu, simülasyon oyunu, kafe işletme oyunu, kahve dükkanı simülasyonu, Türkçe tarayıcı oyunları, tycoon oyunu, ücretsiz web oyunu",
-        "url": "https://hesapgelsin.com/",
-        "image": "https://hesapgelsin.com/welcome_bg.png",
+        "url": "https://www.hesapgelsin.com/",
+        "image": "https://www.hesapgelsin.com/welcome_bg.png",
         "inLanguage": "tr",
         "genre": ["Simülasyon", "İşletme", "Strateji", "Tycoon"],
         "gamePlatform": ["Web tarayıcısı", "Mobil tarayıcı"],
@@ -106,11 +114,11 @@
     <canvas id="game-canvas"></canvas>
 
     <!-- TOP HUD BAR -->
-    <header class="top-hud glass-panel">
+    <header class="top-hud glass-panel" data-nosnippet>
       <div class="brand-section">
         <span class="brand-icon">☕</span>
         <div>
-          <h1 id="cafe-name" class="cafe-title">Ekin Cafe</h1>
+          <div id="cafe-name" class="cafe-title">Ekin Cafe</div>
           <div id="user-name" class="user-subtitle">İşletmeci: Mehmet</div>
         </div>
       </div>
@@ -155,7 +163,7 @@
     </header>
 
     <!-- LEFT SIDEBAR CONTAINER (FLEX COLUMN FOR QUEST & NOTIFICATIONS) -->
-    <aside class="left-sidebar">
+    <aside class="left-sidebar" data-nosnippet>
       <!-- QUEST DRAWER -->
       <div class="quest-drawer glass-panel" title="Tüm Görev Listesini Açmak İçin Tıklayın 📋">
         <div class="quest-header">
@@ -186,7 +194,7 @@
     </aside>
 
     <!-- RIGHT SIDEBAR CONTAINER (FLEX COLUMN FOR KITCHEN / PREPARATION QUEUE) -->
-    <aside class="right-sidebar">
+    <aside class="right-sidebar" data-nosnippet>
       <div id="kitchen-drawer" class="kitchen-drawer glass-panel">
         <div class="kitchen-header">
           <span>🍳</span> MUTFAK & BARIŞTA KUYRUĞU
@@ -198,7 +206,7 @@
     </aside>
 
     <!-- BOTTOM NAVIGATION DOCK -->
-    <nav class="bottom-dock glass-panel">
+    <nav class="bottom-dock glass-panel" data-nosnippet>
       <button id="btn-build" class="dock-btn">
         <span class="icon">🔨</span>
         <span>İnşa</span>
@@ -238,14 +246,14 @@
     </nav>
 
     <!-- BOTTOM-RIGHT ZOOM CONTROLS -->
-    <div class="zoom-controls glass-panel">
+    <div class="zoom-controls glass-panel" data-nosnippet>
       <button id="btn-zoom-in" class="zoom-btn" title="Yakınlaştır (+)">+</button>
       <button id="btn-zoom-out" class="zoom-btn" title="Uzaklaştır (-)">-</button>
       <button id="btn-zoom-reset" class="zoom-btn" title="Sıfırla (100%)">🎯</button>
     </div>
 
     <!-- FLOATING OBJECT SELECTION / SELL & REPAIR POPOVER -->
-    <div id="object-sell-popover" class="object-sell-popover glass-panel">
+    <div id="object-sell-popover" class="object-sell-popover glass-panel" data-nosnippet>
       <div class="popover-header">
         <span id="popover-item-name" class="popover-title">Ahşap Bistro Masası</span>
         <button id="popover-close-btn" class="popover-close-btn">&times;</button>
@@ -272,12 +280,12 @@
     <!-- WELCOME / SPLASH SCREEN OVERLAY -->
     <div id="welcome-screen" class="welcome-screen">
       <div class="welcome-hero-card glass-panel">
-        <div class="welcome-badge-header">
+        <div class="welcome-badge-header" data-nosnippet>
           <span class="welcome-ver-badge">v1.5 • Yağmur & Lo-Fi Müzik Güncellemesi ☕</span>
           <button id="welcome-sound-toggle" class="welcome-sound-btn" title="Ses Mute/Unmute">🔊</button>
         </div>
 
-        <div class="welcome-hero-graphic">
+        <div class="welcome-hero-graphic" data-nosnippet>
           <div class="steam-container">
             <span class="steam-particle s1">~</span>
             <span class="steam-particle s2">~</span>
@@ -289,7 +297,7 @@
         <h1 class="welcome-title">HESAP GELSİN</h1>
         <div class="welcome-subtitle">2.5D İzometrik Kafe Yönetim Simülasyonu</div>
 
-        <div class="welcome-actions">
+        <div class="welcome-actions" data-nosnippet>
           <button id="btn-welcome-start" class="btn-welcome-primary">
             <span>🚀</span> Oyuna Başla
           </button>
@@ -301,7 +309,7 @@
           </button>
         </div>
 
-        <div class="welcome-daily-tip-box">
+        <div class="welcome-daily-tip-box" data-nosnippet>
           <span class="tip-icon">💡</span>
           <span id="welcome-daily-tip-text">İpucu: Baristalarınıza iyi eğitim verin ve hava durumunu takip edin!</span>
         </div>
@@ -338,7 +346,7 @@
     </div>
 
     <!-- GENERIC MODAL OVERLAY -->
-    <div id="modal-overlay" class="modal-overlay">
+    <div id="modal-overlay" class="modal-overlay" data-nosnippet>
       <div class="modal-content glass-panel">
         <div class="modal-header">
           <h2 id="modal-title" class="modal-title">Mağaza & Dekorasyon</h2>
@@ -352,7 +360,7 @@
   </div>
 
   <!-- PHONE PORTRAIT GUARD: shown only on phones held vertically -->
-  <div id="rotate-overlay" class="rotate-overlay" role="alertdialog" aria-labelledby="rotate-title">
+  <div id="rotate-overlay" class="rotate-overlay" data-nosnippet role="alertdialog" aria-labelledby="rotate-title">
     <div class="rotate-card">
       <div class="rotate-phone" aria-hidden="true"><span>☕</span></div>
       <h2 id="rotate-title" class="rotate-title">Telefonunu Yatay Çevir</h2>

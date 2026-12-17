@@ -1,6 +1,16 @@
 User-agent: *
 Allow: /
 
+# Explicitly permit Google Search, Image & Favicon crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Google-Favicon
+Allow: /
+
 # Explicitly permit AI search & answer engine crawlers
 User-agent: OAI-SearchBot
 Allow: /
@@ -20,4 +30,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://hesapgelsin.com/sitemap.xml
+Sitemap: https://www.hesapgelsin.com/sitemap.xml

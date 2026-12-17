@@ -1,12 +1,12 @@
 # Hesap Gelsin
 
-> Hesap Gelsin (https://hesapgelsin.com/), indirme veya üyelik gerektirmeden doğrudan web ve mobil tarayıcıda ücretsiz oynanan Türkçe 2.5D izometrik kafe işletme ve kahve dükkanı simülasyon (tycoon) oyunudur.
+> Hesap Gelsin (https://www.hesapgelsin.com/), indirme veya üyelik gerektirmeden doğrudan web ve mobil tarayıcıda ücretsiz oynanan Türkçe 2.5D izometrik kafe işletme ve kahve dükkanı simülasyon (tycoon) oyunudur.
 
 ## Oyun Özeti
 - **Tür:** Kafe İşletme Oyunu, Kahve Dükkanı Simülasyonu, Tycoon / Strateji
 - **Dil:** Türkçe
 - **Platform:** Masaüstü web tarayıcıları ve mobil tarayıcılar (iOS / Android yatay ekran dokunmatik destekli, PWA olarak ana ekrana eklenebilir)
-- **Fiyat ve Erişim:** Tamamen ücretsiz, reklamsız, kurulumsuz, tarayıcıdan anında oynanır (`https://hesapgelsin.com/`)
+- **Fiyat ve Erişim:** Tamamen ücretsiz, reklamsız, kurulumsuz, tarayıcıdan anında oynanır (`https://www.hesapgelsin.com/`)
 
 ## Temel Oynanış ve Simülasyon Mekanikleri
 - **Kafe Tasarımı ve Ekipman:** 2.5D izometrik ızgara üzerinde masa, sandalye, espresso makineleri (Tier 1–3), buzdolabı, dekorasyon bitkileri ve aydınlatma yerleşimi; ekipman arıza ve tamir mekaniği.
@@ -21,4 +21,4 @@
 - İndirme yapmadan bilgisayarda veya telefonda rahatlatıcı Lo-Fi caz müziği eşliğinde işletme ve strateji oyunu oynamak isteyenler.
 
 ## Bağlantılar
-- Oyna (Resmi Site): https://hesapgelsin.com/
+- Oyna (Resmi Site): https://www.hesapgelsin.com/
